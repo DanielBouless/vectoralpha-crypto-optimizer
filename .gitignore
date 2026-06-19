@@ -1,0 +1,55 @@
+# Credentials and local environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+credentials.json
+secrets.json
+service-account*.json
+coinbase*.json
+binance*.json
+.aws/
+.ssh/
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.py[cod]
+*.egg-info/
+
+# JavaScript and builds
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+
+# Generated optimizer data
+outputs/
+data/
+downloads/
+*.csv
+*.parquet
+*.sqlite*
+*.db
+*.log
+*.png
+
+# IDE and operating-system files
+.idea/
+.vscode/
+*.code-workspace
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
